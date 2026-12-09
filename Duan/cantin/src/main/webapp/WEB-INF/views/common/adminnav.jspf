@@ -1,0 +1,9 @@
+<div class="adminnav"><div class="container">
+  <a href="${ctx}/admin">Tổng quan</a>
+  <a href="${ctx}/admin/dishes">Quản lý món ăn</a>
+  <a href="${ctx}/admin/orders">Quản lý đơn hàng</a>
+  <a href="${ctx}/admin/news">Quản lý tin tức</a>
+  <a href="${ctx}/admin/jobs">Quản lý tuyển dụng</a>
+  <a href="${ctx}/admin/users">Quản lý tài khoản</a>
+  <a href="${ctx}/admin/contacts">Quản lý liên hệ</a>
+</div></div>

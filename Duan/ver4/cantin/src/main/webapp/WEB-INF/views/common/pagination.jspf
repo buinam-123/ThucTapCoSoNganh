@@ -1,0 +1,13 @@
+<%@ page pageEncoding="UTF-8" %>
+<c:if test="${pg.totalPages > 1}">
+<div class="pager">
+  <c:if test="${pg.page > 1}"><a href="<c:out value='${pageBase}'/>page=${pg.page - 1}">‹ Trước</a></c:if>
+  <c:forEach begin="1" end="${pg.totalPages}" var="pn">
+    <c:choose>
+      <c:when test="${pn == pg.page}"><span class="cur">${pn}</span></c:when>
+      <c:otherwise><a href="<c:out value='${pageBase}'/>page=${pn}">${pn}</a></c:otherwise>
+    </c:choose>
+  </c:forEach>
+  <c:if test="${pg.page < pg.totalPages}"><a href="<c:out value='${pageBase}'/>page=${pg.page + 1}">Sau ›</a></c:if>
+</div>
+</c:if>

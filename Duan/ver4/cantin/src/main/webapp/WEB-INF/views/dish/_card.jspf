@@ -1,0 +1,38 @@
+<%@ page pageEncoding="UTF-8" %>
+<div class="card dish">
+  <a class="thumb tone${d.categoryId % 4}" href="${ctx}/dish?id=${d.id}">
+    <c:choose>
+      <c:when test="${not empty d.image}"><img src="${ctx}/uploads/${d.image}" alt="<c:out value='${d.name}'/>"></c:when>
+      <c:otherwise><span class="noimg">${d.icon}</span></c:otherwise>
+    </c:choose>
+    <span class="tag"><c:out value="${d.categoryName}"/></span>
+    <c:if test="${!d.available}"><span class="soldout">Hết hàng</span></c:if>
+  </a>
+  <div class="card-body">
+    <h3><a href="${ctx}/dish?id=${d.id}"><c:out value="${d.name}"/></a></h3>
+    <div class="muted"><span class="stars">★</span> <fmt:formatNumber value="${d.rating}" pattern="0.0"/></div>
+    <p class="desc"><c:out value="${d.shortDescription}"/></p>
+    <c:choose>
+      <c:when test="${!d.available}">
+        <div class="price-row"><span class="price"><fmt:formatNumber value="${d.price}" pattern="#,##0"/>đ</span><span class="badge off">Hết hàng</span></div>
+      </c:when>
+      <c:when test="${compact}">
+        <form class="price-row" method="post" action="${ctx}/account/cart">
+          <input type="hidden" name="action" value="add"><input type="hidden" name="dishId" value="${d.id}">
+          <input type="hidden" name="qty" value="1"><input type="hidden" name="back" value="<c:out value='${backUrl}'/>">
+          <span class="price"><fmt:formatNumber value="${d.price}" pattern="#,##0"/>đ</span>
+          <button class="btn sm">+ Thêm</button>
+        </form>
+      </c:when>
+      <c:otherwise>
+        <div class="price"><fmt:formatNumber value="${d.price}" pattern="#,##0"/>đ</div>
+        <form class="inline" method="post" action="${ctx}/account/cart">
+          <input type="hidden" name="action" value="add"><input type="hidden" name="dishId" value="${d.id}">
+          <input type="hidden" name="back" value="<c:out value='${backUrl}'/>">
+          <input type="number" name="qty" value="1" min="1" max="${d.stock}" aria-label="Số lượng">
+          <button class="btn sm">Thêm vào giỏ</button>
+        </form>
+      </c:otherwise>
+    </c:choose>
+  </div>
+</div>

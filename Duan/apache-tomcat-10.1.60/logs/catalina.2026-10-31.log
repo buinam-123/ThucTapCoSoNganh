@@ -1,0 +1,64 @@
+31-Oct-2026 23:09:34.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+31-Oct-2026 23:09:34.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+31-Oct-2026 23:09:34.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+31-Oct-2026 23:09:34.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+31-Oct-2026 23:09:34.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+31-Oct-2026 23:09:34.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+31-Oct-2026 23:09:34.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot
+31-Oct-2026 23:09:34.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.20.1+1
+31-Oct-2026 23:09:34.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+31-Oct-2026 23:09:34.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60
+31-Oct-2026 23:09:34.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60
+31-Oct-2026 23:09:34.949 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\conf\logging.properties
+31-Oct-2026 23:09:34.950 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+31-Oct-2026 23:09:34.950 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+31-Oct-2026 23:09:34.950 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+31-Oct-2026 23:09:34.951 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+31-Oct-2026 23:09:34.951 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+31-Oct-2026 23:09:34.951 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+31-Oct-2026 23:09:34.951 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+31-Oct-2026 23:09:34.952 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+31-Oct-2026 23:09:34.952 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+31-Oct-2026 23:09:34.952 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+31-Oct-2026 23:09:34.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60
+31-Oct-2026 23:09:34.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60
+31-Oct-2026 23:09:34.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\temp
+31-Oct-2026 23:09:34.963 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Microsoft SQL Server\170\Tools\Binn;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files\dotnet;C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\\bin;C:\Program Files\Google\Chrome\Application;C:\Users\admin\AppData\Local\Kingsoft\WPS Office\12.1.0.28485\office6;C:\Program Files\apache-maven-3.9.16\bin;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn;C:\Program Files\Microsoft SQL Server\170\DTS\Binn;C:\Program Files\WSL;C:\Program Files\Git\cmd;C:\Program Files\Kubernetes\Minikube;E:\app\AOMEI Partition Assistant;C:\Users\admin\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\admin\AppData\Local\Programs\Python\Python314\;C:\Users\admin\AppData\Local\Microsoft\WindowsApps;C:\Users\admin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\admin\.dotnet\tools;C:\Users\admin\AppData\Local\GitHubDesktop\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.2\bin;C:\Users\admin\AppData\Local\PowerToys\DSCModules\;C:\msys64\mingw64\bin;C:\msys64\ucrt64\bin;;C:\Users\admin\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\admin\AppData\Local\Microsoft\WinGet\Packages\Kubernetes.kubectl_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\admin\AppData\Local\Microsoft\WinGet\Packages\Helm.Helm_Microsoft.Winget.Source_8wekyb3d8bbwe\windows-amd64;;.]
+31-Oct-2026 23:09:35.163 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+31-Oct-2026 23:09:35.188 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [422] milliseconds
+31-Oct-2026 23:09:35.231 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+31-Oct-2026 23:09:35.231 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+31-Oct-2026 23:09:35.258 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\cantin.war]
+31-Oct-2026 23:09:36.233 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+31-Oct-2026 23:09:36.321 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\cantin.war] has finished in [1,062] ms
+31-Oct-2026 23:09:36.321 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\docs]
+31-Oct-2026 23:09:36.346 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\docs] has finished in [25] ms
+31-Oct-2026 23:09:36.347 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\examples]
+31-Oct-2026 23:09:36.638 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\examples] has finished in [291] ms
+31-Oct-2026 23:09:36.639 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\host-manager]
+31-Oct-2026 23:09:36.668 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\host-manager] has finished in [29] ms
+31-Oct-2026 23:09:36.669 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\manager]
+31-Oct-2026 23:09:36.695 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\manager] has finished in [26] ms
+31-Oct-2026 23:09:36.695 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\ROOT]
+31-Oct-2026 23:09:36.714 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Mon_hoc_tren_truong\6_thuc_tap_co_so_nganh\Duan\apache-tomcat-10.1.60\webapps\ROOT] has finished in [18] ms
+31-Oct-2026 23:09:36.718 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+31-Oct-2026 23:09:36.759 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1570] milliseconds
+31-Oct-2026 23:18:14.415 INFO [http-nio-8080-exec-9] cantin.util.MailUtil.send [MAIL-DEMO] Tới: haisot1234@gmail.com | Tiêu đề: Xác nhận đơn hàng DH000004
+Cảm ơn bạn đã đặt hàng tại Căn tin.
+Mã đơn hàng: DH000004
+
+- Kem dừa x1
+- Bánh kem x1
+
+Phí vận chuyển: 0đ
+Tổng tiền: 128000đ
+31-Oct-2026 23:22:33.141 INFO [http-nio-8080-exec-1] cantin.util.MailUtil.send [MAIL-DEMO] Tới: haisot1234@gmail.com | Tiêu đề: Xác nhận đơn hàng DH000005
+Cảm ơn bạn đã đặt hàng tại Căn tin.
+Mã đơn hàng: DH000005
+
+- Sinh tố bơ x1
+- Rau câu dừa x1
+- Kem dừa x1
+
+Phí vận chuyển: 0đ
+Tổng tiền: 75000đ

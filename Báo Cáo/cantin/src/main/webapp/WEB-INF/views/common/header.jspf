@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><c:out value="${pageTitle}"/> - Căn tin</title>
+  <link rel="stylesheet" href="${ctx}/assets/css/style.css">
+</head>
+<body>
+<header class="topbar"><div class="container nav">
+  <a class="brand" href="${ctx}/home">Căn tin</a>
+  <nav class="links">
+    <a href="${ctx}/menu">Thực đơn</a>
+    <a href="${ctx}/news">Tin tức</a>
+    <a href="${ctx}/jobs">Tuyển dụng</a>
+    <a href="${ctx}/contact">Liên hệ</a>
+  </nav>
+  <nav class="links right">
+    <c:choose>
+      <c:when test="${not empty sessionScope.user}">
+        <a href="${ctx}/account/cart">Giỏ hàng <span class="badge"><c:out value="${empty sessionScope.cartCount ? 0 : sessionScope.cartCount}"/></span></a>
+        <a href="${ctx}/account/orders">Đơn hàng</a>
+        <a href="${ctx}/account/profile"><c:out value="${sessionScope.user.fullName}"/></a>
+        <c:if test="${sessionScope.user.admin}"><a href="${ctx}/admin">Quản trị</a></c:if>
+        <a href="${ctx}/logout">Đăng xuất</a>
+      </c:when>
+      <c:otherwise>
+        <a href="${ctx}/login">Đăng nhập</a>
+        <a href="${ctx}/register">Đăng ký</a>
+      </c:otherwise>
+    </c:choose>
+  </nav>
+</div></header>
+<main class="container">
+<c:if test="${not empty sessionScope.flashSuccess}"><div class="alert ok"><c:out value="${sessionScope.flashSuccess}"/></div><c:remove var="flashSuccess" scope="session"/></c:if>
+<c:if test="${not empty sessionScope.flashError}"><div class="alert err"><c:out value="${sessionScope.flashError}"/></div><c:remove var="flashError" scope="session"/></c:if>
+<c:if test="${not empty sessionScope.flashInfo}"><div class="alert info"><c:out value="${sessionScope.flashInfo}"/></div><c:remove var="flashInfo" scope="session"/></c:if>
+<c:if test="${not empty errors}"><div class="alert err"><ul><c:forEach var="e" items="${errors}"><li><c:out value="${e}"/></li></c:forEach></ul></div></c:if>

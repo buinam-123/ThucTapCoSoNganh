@@ -1,0 +1,10 @@
+<%@ page pageEncoding="UTF-8" %>
+<%-- Dùng: <c:set var="st" value="${o.status}"/> rồi include file này --%>
+<c:choose>
+  <c:when test="${st == 'Chờ xử lý'}"><c:set var="stc" value="warning"/></c:when>
+  <c:when test="${st == 'Đã xác nhận'}"><c:set var="stc" value="info"/></c:when>
+  <c:when test="${st == 'Đang chuẩn bị'}"><c:set var="stc" value="primary"/></c:when>
+  <c:when test="${st == 'Hoàn thành'}"><c:set var="stc" value="success"/></c:when>
+  <c:otherwise><c:set var="stc" value="secondary"/></c:otherwise>
+</c:choose>
+<span class="badge text-bg-${stc}"><c:out value="${st}"/></span>

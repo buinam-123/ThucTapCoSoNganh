@@ -1,0 +1,21 @@
+<%@ page pageEncoding="UTF-8" %>
+<c:if test="${pg.totalPages > 1}">
+<nav aria-label="Phân trang">
+  <ul class="pagination justify-content-center flex-wrap mt-4">
+    <c:choose>
+      <c:when test="${pg.page > 1}"><li class="page-item"><a class="page-link" href="<c:out value='${pageBase}'/>page=${pg.page - 1}">Trước</a></li></c:when>
+      <c:otherwise><li class="page-item disabled"><span class="page-link">Trước</span></li></c:otherwise>
+    </c:choose>
+    <c:forEach begin="1" end="${pg.totalPages}" var="pn">
+      <c:choose>
+        <c:when test="${pn == pg.page}"><li class="page-item active" aria-current="page"><span class="page-link">${pn}</span></li></c:when>
+        <c:otherwise><li class="page-item"><a class="page-link" href="<c:out value='${pageBase}'/>page=${pn}">${pn}</a></li></c:otherwise>
+      </c:choose>
+    </c:forEach>
+    <c:choose>
+      <c:when test="${pg.page < pg.totalPages}"><li class="page-item"><a class="page-link" href="<c:out value='${pageBase}'/>page=${pg.page + 1}">Sau</a></li></c:when>
+      <c:otherwise><li class="page-item disabled"><span class="page-link">Sau</span></li></c:otherwise>
+    </c:choose>
+  </ul>
+</nav>
+</c:if>

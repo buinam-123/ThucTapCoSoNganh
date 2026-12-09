@@ -1,0 +1,10 @@
+<%@ page pageEncoding="UTF-8" %>
+<ul class="nav nav-pills flex-wrap gap-1 mb-4 pb-3 border-bottom">
+  <li class="nav-item"><a class="nav-link ${navPath == '/admin' or navPath == '/admin/' ? 'active' : 'link-body-emphasis'}" href="${ctx}/admin">Tổng quan</a></li>
+  <li class="nav-item"><a class="nav-link ${fn:startsWith(navPath, '/admin/dishes') ? 'active' : 'link-body-emphasis'}" href="${ctx}/admin/dishes">Món ăn</a></li>
+  <li class="nav-item"><a class="nav-link ${fn:startsWith(navPath, '/admin/orders') ? 'active' : 'link-body-emphasis'}" href="${ctx}/admin/orders">Đơn hàng</a></li>
+  <li class="nav-item"><a class="nav-link ${fn:startsWith(navPath, '/admin/news') ? 'active' : 'link-body-emphasis'}" href="${ctx}/admin/news">Tin tức</a></li>
+  <li class="nav-item"><a class="nav-link ${fn:startsWith(navPath, '/admin/jobs') ? 'active' : 'link-body-emphasis'}" href="${ctx}/admin/jobs">Tuyển dụng</a></li>
+  <li class="nav-item"><a class="nav-link ${fn:startsWith(navPath, '/admin/users') ? 'active' : 'link-body-emphasis'}" href="${ctx}/admin/users">Tài khoản</a></li>
+  <li class="nav-item"><a class="nav-link ${fn:startsWith(navPath, '/admin/contacts') ? 'active' : 'link-body-emphasis'}" href="${ctx}/admin/contacts">Liên hệ</a></li>
+</ul>

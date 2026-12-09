@@ -1,0 +1,5 @@
+<%@ page pageEncoding="UTF-8" %>
+</main>
+<footer><div class="container">Căn tin &copy; Website demo MVC - Java Servlet/JSP + JDBC thuần</div></footer>
+</body>
+</html>
